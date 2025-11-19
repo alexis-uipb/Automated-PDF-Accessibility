@@ -1,0 +1,621 @@
+%PDF-2.0
+%ÌÕÁÔÅØĞÄÆ
+31 0 obj
+<< /Type /Metadata /Subtype /XML /Length 16827 >>      
+stream
+
+<?xpacket begin="ï»¿" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:pdf="http://ns.adobe.com/pdf/1.3/"
+    xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/"
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/"
+    xmlns:xmp="http://ns.adobe.com/xap/1.0/"
+    xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"
+    xmlns:stEvt="http://ns.adobe.com/xap/1.0/sType/ResourceEvent#"
+    xmlns:pdfaid="http://www.aiim.org/pdfa/ns/id/"
+    xmlns:pdfuaid="http://www.aiim.org/pdfua/ns/id/"
+    xmlns:pdfx="http://ns.adobe.com/pdfx/1.3/"
+    xmlns:pdfxid="http://www.npes.org/pdfx/ns/id/"
+    xmlns:prism="http://prismstandard.org/namespaces/basic/3.0/"
+    xmlns:stFnt="http://ns.adobe.com/xap/1.0/sType/Font#"
+    xmlns:Iptc4xmpCore="http://iptc.org/std/Iptc4xmpCore/1.0/xmlns/"
+    xmlns:pdfaExtension="http://www.aiim.org/pdfa/ns/extension/"
+    xmlns:pdfaSchema="http://www.aiim.org/pdfa/ns/schema#"
+    xmlns:pdfaProperty="http://www.aiim.org/pdfa/ns/property#"
+    xmlns:pdfaType="http://www.aiim.org/pdfa/ns/type#"
+    xmlns:pdfaField="http://www.aiim.org/pdfa/ns/field#"
+    xmlns:pdfd="http://pdfa.org/declarations/">
+   <pdfaExtension:schemas>
+    <rdf:Bag>
+     <rdf:li rdf:parseType="Resource">
+      <pdfaSchema:schema>XMP Media Management Schema</pdfaSchema:schema>
+      <pdfaSchema:prefix>xmpMM</pdfaSchema:prefix>
+      <pdfaSchema:namespaceURI>http://ns.adobe.com/xap/1.0/mm/</pdfaSchema:namespaceURI>
+      <pdfaSchema:property>
+       <rdf:Seq>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>OriginalDocumentID</pdfaProperty:name>
+         <pdfaProperty:valueType>URI</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>The common identifier for all versions and renditions of a document.</pdfaProperty:description>
+        </rdf:li>
+       </rdf:Seq>
+      </pdfaSchema:property>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <pdfaSchema:schema>PDF/A Identification Schema</pdfaSchema:schema>
+      <pdfaSchema:prefix>pdfaid</pdfaSchema:prefix>
+      <pdfaSchema:namespaceURI>http://www.aiim.org/pdfa/ns/id/</pdfaSchema:namespaceURI>
+      <pdfaSchema:property>
+       <rdf:Seq>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>year</pdfaProperty:name>
+         <pdfaProperty:valueType>Integer</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>Year of standard</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>rev</pdfaProperty:name>
+         <pdfaProperty:valueType>Integer</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>Revision year of standard</pdfaProperty:description>
+        </rdf:li>
+       </rdf:Seq>
+      </pdfaSchema:property>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <pdfaSchema:schema>PDF/UA Universal Accessibility Schema</pdfaSchema:schema>
+      <pdfaSchema:prefix>pdfuaid</pdfaSchema:prefix>
+      <pdfaSchema:namespaceURI>http://www.aiim.org/pdfua/ns/id/</pdfaSchema:namespaceURI>
+      <pdfaSchema:property>
+       <rdf:Seq>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>part</pdfaProperty:name>
+         <pdfaProperty:valueType>Integer</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>Part of ISO 14289 standard</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>rev</pdfaProperty:name>
+         <pdfaProperty:valueType>Integer</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>Revision of ISO 14289 standard</pdfaProperty:description>
+        </rdf:li>
+       </rdf:Seq>
+      </pdfaSchema:property>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <pdfaSchema:schema>PDF/X ID Schema</pdfaSchema:schema>
+      <pdfaSchema:prefix>pdfxid</pdfaSchema:prefix>
+      <pdfaSchema:namespaceURI>http://www.npes.org/pdfx/ns/id/</pdfaSchema:namespaceURI>
+      <pdfaSchema:property>
+       <rdf:Seq>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>GTS_PDFXVersion</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>ID of PDF/X standard</pdfaProperty:description>
+        </rdf:li>
+       </rdf:Seq>
+      </pdfaSchema:property>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <pdfaSchema:schema>PRISM Basic Metadata</pdfaSchema:schema>
+      <pdfaSchema:prefix>prism</pdfaSchema:prefix>
+      <pdfaSchema:namespaceURI>http://prismstandard.org/namespaces/basic/3.0/</pdfaSchema:namespaceURI>
+      <pdfaSchema:property>
+       <rdf:Seq>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>complianceProfile</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>PRISM specification compliance profile to which this document adheres</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>publicationName</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>Publication name</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>aggregationType</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>Publication type</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>bookEdition</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>Edition of the book in which the document was published</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>volume</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>Publication volume number</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>number</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>Publication issue number within a volume</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>pageRange</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>Page range for the document within the print version of its publication</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>issn</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>ISSN for the printed publication in which the document was published</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>eIssn</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>ISSN for the electronic publication in which the document was published</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>isbn</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>ISBN for the publication in which the document was published</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>doi</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>Digital Object Identifier for the document</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>url</pdfaProperty:name>
+         <pdfaProperty:valueType>URL</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>URL at which the document can be found</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>byteCount</pdfaProperty:name>
+         <pdfaProperty:valueType>Integer</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>Approximate file size in octets</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>pageCount</pdfaProperty:name>
+         <pdfaProperty:valueType>Integer</pdfaProperty:valueType>
+         <pdfaProperty:category>internal</pdfaProperty:category>
+         <pdfaProperty:description>Number of pages in the print version of the document</pdfaProperty:description>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>subtitle</pdfaProperty:name>
+         <pdfaProperty:valueType>Text</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>Document's subtitle</pdfaProperty:description>
+        </rdf:li>
+       </rdf:Seq>
+      </pdfaSchema:property>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <pdfaSchema:schema>PDF Declarations Schema</pdfaSchema:schema>
+      <pdfaSchema:prefix>pdfd</pdfaSchema:prefix>
+      <pdfaSchema:namespaceURI>http://pdfa.org/declarations/</pdfaSchema:namespaceURI>
+      <pdfaSchema:property>
+       <rdf:Seq>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaProperty:name>declarations</pdfaProperty:name>
+         <pdfaProperty:valueType>Bag declaration</pdfaProperty:valueType>
+         <pdfaProperty:category>external</pdfaProperty:category>
+         <pdfaProperty:description>An unordered array of PDF Declaration entries, where each PDF Declaration representing a statement of conformance with an identified external standard or profile, along with optional information identifying the nature of the claim.</pdfaProperty:description>
+        </rdf:li>
+       </rdf:Seq>
+      </pdfaSchema:property>
+      <pdfaSchema:valueType>
+       <rdf:Seq>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaType:type>claim</pdfaType:type>
+         <pdfaType:namespaceURI>http://pdfa.org/declarations/</pdfaType:namespaceURI>
+         <pdfaType:prefix>pdfd</pdfaType:prefix>
+         <pdfaType:description>A structure describing properties of an individualclaim.</pdfaType:description>
+         <pdfaType:field>
+          <rdf:Seq>
+           <rdf:li rdf:parseType="Resource">
+            <pdfaField:name>claimReport</pdfaField:name>
+            <pdfaField:valueType>Text</pdfaField:valueType>
+            <pdfaField:description>A URL to a report containing details of the specific conformance claim.</pdfaField:description>
+           </rdf:li>
+           <rdf:li rdf:parseType="Resource">
+            <pdfaField:name>claimCredentials</pdfaField:name>
+            <pdfaField:valueType>Text</pdfaField:valueType>
+            <pdfaField:description>The claimant's credentials.</pdfaField:description>
+           </rdf:li>
+           <rdf:li rdf:parseType="Resource">
+            <pdfaField:name>claimDate</pdfaField:name>
+            <pdfaField:valueType>Text</pdfaField:valueType>
+            <pdfaField:description>A date identifying when the claim was made.</pdfaField:description>
+           </rdf:li>
+           <rdf:li rdf:parseType="Resource">
+            <pdfaField:name>claimBy</pdfaField:name>
+            <pdfaField:valueType>Text</pdfaField:valueType>
+            <pdfaField:description>The name of the organization and/or individual and/or software making the claim.</pdfaField:description>
+           </rdf:li>
+          </rdf:Seq>
+         </pdfaType:field>
+        </rdf:li>
+        <rdf:li rdf:parseType="Resource">
+         <pdfaType:type>declaration</pdfaType:type>
+         <pdfaType:namespaceURI>http://pdfa.org/declarations/</pdfaType:namespaceURI>
+         <pdfaType:prefix>pdfd</pdfaType:prefix>
+         <pdfaType:description>A structure describing a single PDF Declaration asserting conformance with an externally-identified standard or profile.</pdfaType:description>
+         <pdfaType:field>
+          <rdf:Seq>
+           <rdf:li rdf:parseType="Resource">
+            <pdfaField:name>conformsTo</pdfaField:name>
+            <pdfaField:valueType>Text</pdfaField:valueType>
+            <pdfaField:description>A property containing a URI specifying the standard or profile by the PDF Declaration. This property is intended to mirror the Dublin Core property dc:conformsTo.</pdfaField:description>
+           </rdf:li>
+           <rdf:li rdf:parseType="Resource">
+            <pdfaField:name>claimData</pdfaField:name>
+            <pdfaField:valueType>Bag claim</pdfaField:valueType>
+            <pdfaField:description>An unordered array of claim data, where each claim identifies the nature of the claim.</pdfaField:description>
+           </rdf:li>
+          </rdf:Seq>
+         </pdfaType:field>
+        </rdf:li>
+       </rdf:Seq>
+      </pdfaSchema:valueType>
+     </rdf:li>
+    </rdf:Bag>
+   </pdfaExtension:schemas>
+   <pdf:Producer>luahbtex-1.21.0</pdf:Producer>
+   <pdf:PDFVersion>2.0</pdf:PDFVersion>
+   <pdfuaid:part>2</pdfuaid:part>
+   <pdfuaid:rev>2024</pdfuaid:rev>
+   <pdfd:declarations>
+    <rdf:Bag>
+     <rdf:li rdf:parseType="Resource">
+      <pdfd:conformsTo>http://pdfa.org/declarations/wtpdf#accessibility1.0</pdfd:conformsTo>
+      <pdfd:claimData>
+       <rdf:Bag>
+        <rdf:li rdf:parseType="Resource">
+         <pdfd:claimBy>LaTeX Project</pdfd:claimBy>
+         <pdfd:claimDate>2025-10-28</pdfd:claimDate>
+        </rdf:li>
+       </rdf:Bag>
+      </pdfd:claimData>
+     </rdf:li>
+     <rdf:li rdf:parseType="Resource">
+      <pdfd:conformsTo>http://pdfa.org/declarations/wtpdf#reuse1.0</pdfd:conformsTo>
+      <pdfd:claimData>
+       <rdf:Bag>
+        <rdf:li rdf:parseType="Resource">
+         <pdfd:claimBy>LaTeX Project</pdfd:claimBy>
+         <pdfd:claimDate>2025-10-28</pdfd:claimDate>
+        </rdf:li>
+       </rdf:Bag>
+      </pdfd:claimData>
+     </rdf:li>
+    </rdf:Bag>
+   </pdfd:declarations>
+   <dc:creator>
+    <rdf:Seq>
+     <rdf:li xml:lang="x-default">Alexis Hernandez</rdf:li>
+    </rdf:Seq>
+   </dc:creator>
+   <dc:title>
+    <rdf:Alt>
+     <rdf:li xml:lang="x-default">Faculty Salary Study</rdf:li>
+    </rdf:Alt>
+   </dc:title>
+   <dc:type>
+    <rdf:Bag>
+     <rdf:li>Text</rdf:li>
+    </rdf:Bag>
+   </dc:type>
+   <dc:language>
+    <rdf:Bag>
+     <rdf:li>en</rdf:li>
+    </rdf:Bag>
+   </dc:language>
+   <dc:date>
+    <rdf:Seq>
+     <rdf:li>2025-10-28T12:32:53-05:00</rdf:li>
+    </rdf:Seq>
+   </dc:date>
+   <dc:format>application/pdf</dc:format>
+   <dc:source>example.tex</dc:source>
+   <xmp:CreatorTool>LaTeX with hyperref</xmp:CreatorTool>
+   <xmp:CreateDate>2025-10-28T12:32:53-05:00</xmp:CreateDate>
+   <xmp:ModifyDate>2025-10-28T12:32:53-05:00</xmp:ModifyDate>
+   <xmp:MetadataDate>2025-10-28T12:32:53-05:00</xmp:MetadataDate>
+   <xmpMM:DocumentID>uuid:175b86e3-b28a-4135-8e10-7a4b283661dc</xmpMM:DocumentID>
+   <xmpMM:InstanceID>uuid:1245b22a-060d-472c-83b3-f439bd36b9e1</xmpMM:InstanceID>
+   <prism:complianceProfile>three</prism:complianceProfile>
+   <prism:pageCount>1</prism:pageCount>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+<?xpacket end="w"?>
+endstream
+endobj
+33 0 obj
+<< /Filter /FlateDecode /Length 719 >>        
+stream
+xÚUÛnÛ0}÷WèêHÔ,q¬@†å­èC›µCuİÖÛş~¤îNâ 0Ù$%’‡ôâõÇışùğO°¯oİâÃ¯ÃóÓışÀV7ënƒk*YíºÅVhæ{oÀ(¶{êãøfYåzå%Û½°Û%çÒNâ.Öœ+—±¸Vœ[wé†+'´E3Cf#.@5€dßÇQnü åÖÄ«´@ß•¨nÈ–î"}8Ñ&C2ccK÷ûtf•|Ú)|XÕ3ÇŒ¨!ÒNx[İMgaKòáJq«BvPŒG¤ˆ Òq˜BÖÛI«á*ø¥˜BNüp·»î6»îç´ª7Ú±ıKw{‡Â/¸®ÇÂ8ö'˜½0eîßØçîÓ™"ÉÛï‡·Çıáùõûr¹¸Y¶3,¢÷ZãKC ×K«™¼ÇÂ& d+:.…1	L§ZÓ>xÊåAsŠ5~[Jºòœ'#NC..9‘ÏŸÄ-›¸…Ö=è÷„~½h£7ÓÆ‹Ş(‘ã†Mª©O{¢D(áËrgK‰ÇzY¼’½~Òáñï!ã†IÕæ:×XÙƒÒó¸a–±Õ
+ı’Œlä¶ål’Ã1õ«b­YÚ­ŞOwgİ±ÖÖ±ÅsëÛÙvŒúÀÁ¤Sé2fÚ»]õggb??áÉ”Ã˜Ç¨#{­’í8Íq6i¼ˆF¾‰s€æ„–Q/Öíª9ß)÷òÈ£,ç?ğo[0[R ·ÀgNÔQ;ˆò8 ËÆkRe–§LÂeò|yä3‘ZHrfJD>u=˜›I”şÀ95Å;G 'nUâ~,Hè"‚"İNµÀKDUZdœ$¶dÍ×Ÿ¨[VÓ…*$$9Ú9NLıœ¡‡ò½”efh^½GéU››"æé´I´Ëƒpf6¿Còˆ6ßì
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Contents 33 0 R /Resources 32 0 R /MediaBox [ 0 0 612 792 ] /StructParents 0/Tabs /S /Parent 45 0 R >>
+endobj
+34 0 obj
+<< /D [ 21 0 R /XYZ 71 757.862 null ] >>
+endobj
+35 0 obj
+[ 27 0 R /XYZ 71 757.862 null ]
+endobj
+37 0 obj
+<< /D [ 21 0 R /XYZ 72 720 null ] >>
+endobj
+38 0 obj
+[ 22 0 R /XYZ 72 720 null ]
+endobj
+39 0 obj
+<< /D [ 21 0 R /XYZ 228.375 723.985 null ] >>
+endobj
+40 0 obj
+[ 25 0 R /XYZ 228.375 723.985 null ]
+endobj
+42 0 obj
+<< /D [ 21 0 R /XYZ 72 703.597 null ] >>
+endobj
+43 0 obj
+[ 27 0 R /XYZ 72 703.597 null ]
+endobj
+32 0 obj
+<< /ExtGState 1 0 R /Font << /F15 36 0 R /F17 41 0 R /F28 44 0 R >> >>
+endobj
+1 0 obj
+<< /opacity1 <</ca 1/CA 1>>  >>
+endobj
+46 0 obj
+<< /Marked true  >>
+endobj
+47 0 obj
+<< /DisplayDocTitle true  >>
+endobj
+48 0 obj
+<< /Subtype /text#2Fhtml/Type /EmbeddedFile /Params<</ModDate (D:20250307165359-06'00') /Size 269 /CheckSum (1DB506B8E3FAB1E8FF73FA6A9D6F59CA) >> /Filter /FlateDecode /Length 163 >>        
+stream
+xÚ;Â0†÷œ"0°°$¥37@Ò&m-L%V¥õî„ª£íÿñÉMæB®„²•9·†D;BvÀ%ºË­§N¾„”cğ›^É>ÕO“&ôpšYÎî©-æH¦(ô„ŞAOaxèÅ%ÆÁÂÉ+Q¯Ââò£êlé*I½n•ÿYÕˆ)33’­›ø5bwğ§N«hûŞ^ê^‡
+endstream
+endobj
+49 0 obj
+<< /Type /Filespec /AFRelationship /Supplement /F (latex-list-css.html) /UF <FEFF006C0061007400650078002D006C006900730074002D006300730073002E00680074006D006C> /EF<</F 48 0 R/UF 48 0 R>> >>
+endobj
+50 0 obj
+<< /Subtype /text#2Fhtml/Type /EmbeddedFile /Params<</ModDate (D:20250307165359-06'00') /Size 1585 /CheckSum (C990518C1DA544F222FFCBDD390BDFAE) >> /Filter /FlateDecode /Length 400 >>        
+stream
+xÚí•ÁnÂ0†ïy
+i:
+»†öÓ¸mDHº$Œ1Ä»/I‹-ƒõ>¥ıóÇv¿Ø*Ì­ÛK\ğ¿cK‰OLŠ\ÁÂ?šxåT¹"YBòşTFçŞLvqG/s]ÜÈu'Wı7â7wØRŠ›îh8’q.T‘¦3‡_.‰	i”Î…d£¿“¶ºÃåZ¸zÿN|øÜyÓúUÿî]©waŞ&.1k J‹wK¬qG½z$dü[‹IíG™6`YÆŒ€Ç1!¯v[–Ú8ıSV–ÈS+¤J+ SúÖ½Æd¥¥6Ôùe[2ƒÊ|ñÿÓtsšª¸;Tñ˜ª{Ê…ÏötÃ\ÆÇfÌÑzXjÃÑÄ]ÌäBUÍ5ÁMÕ!-T¨¦ôô*öEÈ4l®…úíNIi¢³ÂKíÄ§Ş8ìw¤éC@àó¿	å|ß½ô|w&ø±eNh_[¢ì½àÂÑ\ƒ¦­5(ıÚ'Î V–LCÉG2×ŸˆPù³6øÚ
+endstream
+endobj
+51 0 obj
+<< /Type /Filespec /AFRelationship /Supplement /F (latex-align-css.html) /UF <FEFF006C0061007400650078002D0061006C00690067006E002D006300730073002E00680074006D006C> /EF<</F 50 0 R/UF 50 0 R>> >>
+endobj
+6 0 obj
+<< /Nums [0 [ 26 0 R 28 0 R 30 0 R] 
+] >>
+endobj
+52 0 obj
+<< /Limits [(ID.002) (ID.010)]/Names [(ID.002) 22 0 R (ID.003) 23 0 R (ID.004) 24 0 R (ID.005) 25 0 R (ID.006) 26 0 R (ID.007) 27 0 R (ID.008) 28 0 R (ID.009) 29 0 R (ID.010) 30 0 R ] >>
+endobj
+53 0 obj
+<< /Kids [52 0 R] >>
+endobj
+7 0 obj
+<< /Artifact /NonStruct /DocumentFragment /Art /Aside /Note /H7 /H6 /H8 /H6 /H9 /H6 /H10 /H6 /Title /P /FENote /Note /Sub /Span /Em /Span /Strong /Span /title /P /part /P /section /H1 /subsection /H2 /subsubsection /H3 /paragraph /H4 /subparagraph /H5 /list /L /itemize /L /enumerate /L /description /L /quote /BlockQuote /quotation /BlockQuote /verbatim /P /item /LI /itemlabel /Lbl /itembody /LBody /footnote /Note /footnotemark /Lbl /footnotelabel /Lbl /text-unit /Part /text /P /theorem-like /Sect /codeline /Span /float /Note /figures /Sect /tables /Sect  >>
+endobj
+54 0 obj
+<< /justify <</O/Layout/TextAlign/Justify>>
+/TH-both <</O/Table/Scope/Both>>
+/TH-row <</O/Table/Scope/Row>>
+/TH-col <</O/Table/Scope/Column>>
+ >>
+endobj
+9 0 obj
+<< /Type /Namespace /NS (http://iso.org/pdf/ssn)  >>
+endobj
+11 0 obj
+<< /Type /Namespace /NS (http://iso.org/pdf2/ssn)  >>
+endobj
+13 0 obj
+<< /Type /Namespace /NS (http://www.w3.org/1998/Math/MathML)  >>
+endobj
+16 0 obj
+<< /title [/Title 11 0 R] /part [/Title 11 0 R] /section [/H1 11 0 R] /subsection [/H2 11 0 R] /subsubsection [/H3 11 0 R] /paragraph [/H4 11 0 R] /subparagraph [/H5 11 0 R] /list [/L 11 0 R] /itemize [/L 11 0 R] /enumerate [/L 11 0 R] /description [/L 11 0 R] /quote [/BlockQuote 9 0 R] /quotation [/BlockQuote 9 0 R] /verbatim [/P 11 0 R] /item [/LI 11 0 R] /itemlabel [/Lbl 11 0 R] /itembody [/LBody 11 0 R] /footnote [/FENote 11 0 R] /footnotemark [/Lbl 11 0 R] /footnotelabel [/Lbl 11 0 R] /text-unit [/Part 11 0 R] /text [/P 11 0 R] /theorem-like [/Sect 11 0 R] /codeline [/Sub 11 0 R] /float [/Aside 11 0 R] /figures [/Sect 11 0 R] /tables [/Sect 11 0 R]  >>
+endobj
+15 0 obj
+<< /Type /Namespace /NS (https://www.latex-project.org/ns/dflt) /RoleMapNS 16 0 R  >>
+endobj
+18 0 obj
+<< /chapter [/H1 11 0 R] /section [/H2 11 0 R] /subsection [/H3 11 0 R] /subsubsection [/H4 11 0 R] /paragraph [/H5 11 0 R] /subparagraph [/H6 11 0 R]  >>
+endobj
+17 0 obj
+<< /Type /Namespace /NS (https://www.latex-project.org/ns/book) /RoleMapNS 18 0 R  >>
+endobj
+19 0 obj
+<< /Type /Namespace /NS (data:,9E5B874A-1EEA-866E-2A32-A93D48813A6)  >>
+endobj
+8 0 obj
+[ 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R  ]
+endobj
+22 0 obj
+<<  /Type /StructElem /S /Document /NS 11 0 R  /P 5 0 R /K 25 0 R /ID (ID.002) >>
+endobj
+23 0 obj
+<<  /Type /StructElem /S /Artifact /NS 15 0 R  /P 5 0 R /ID (ID.003) >>
+endobj
+24 0 obj
+<<  /Type /StructElem /S /Artifact /NS 15 0 R  /P 5 0 R /ID (ID.004) >>
+endobj
+25 0 obj
+<<  /Type /StructElem /S /Sect /NS 11 0 R  /P 22 0 R /K [26 0 R 27 0 R] /ID (ID.005) >>
+endobj
+26 0 obj
+<<  /Type /StructElem /C /justify /S /subsection /NS 15 0 R  /P 25 0 R /K <</Type /MCR /Pg 21 0 R /MCID 0>>  /ID (ID.006) >>
+endobj
+27 0 obj
+<<  /Type /StructElem /S /Sect /NS 11 0 R  /P 25 0 R /K [28 0 R 29 0 R] /ID (ID.007) >>
+endobj
+28 0 obj
+<<  /Type /StructElem /C /justify /S /subsubsection /NS 15 0 R  /P 27 0 R /K <</Type /MCR /Pg 21 0 R /MCID 1>>  /ID (ID.008) >>
+endobj
+29 0 obj
+<<  /Type /StructElem /S /text-unit /NS 15 0 R  /P 27 0 R /K 30 0 R /ID (ID.009) >>
+endobj
+30 0 obj
+<<  /Type /StructElem /C /justify /S /text /NS 15 0 R  /P 29 0 R /K <</Type /MCR /Pg 21 0 R /MCID 2>>  /ID (ID.010) >>
+endobj
+5 0 obj
+<<  /Type /StructTreeRoot /Namespaces 8 0 R /AF [49 0 R 51 0 R] /IDTree 53 0 R /ClassMap 54 0 R /ParentTree 6 0 R /RoleMap 7 0 R /K 22 0 R >>
+endobj
+55 0 obj
+[ 28 [ 559 ] 43 [ 511 ] 46 [ 882 ] 50 [ 527 ] 81 [ 575 ] 96 [ 474 639 ] 103 [ 383 ] 105 [ 447 ] 109 [ 639 ] ]
+endobj
+57 0 obj
+<< /Subtype /CIDFontType0C /Filter /FlateDecode /Length 1369 >>       
+stream
+xÚmTLSW¾Ò>®ü”bhñ½§“ZDæ&ûq‚Ğˆˆ"èŠZi®Ğb ÈtÖ¯ üˆº€PDù›"LêOnqÄ™85[İ’)KÔ˜I¶¸óÜ5Ù^·l‹ÉÎMÎ½÷œsï¹ßwO|}Aaê•ikÖgÆf®İ`.×š–$Ä§˜Ët^šc¸ù¬˜â"7à(p¡¾8J,¸&ö}±_ˆ©#|Ë…ó"Ø@¯ñ~%¬/ôÜâHDú …!zŒ8şZ!ùß”‰Ê„„¤TsEµÅPRjc–Æyõr&EÉdh‹Œæ*«ÑÀhM:&CÉ¬U2Yæ*Şj`bÌ&f»¾T[VÌ˜‹™\}c·ê-V¦Äb¶WX)™ÜRƒ•©2[Œ?[ôez­U¯cì&ŞÂØJõŒzcN.“n6Ù˜LC‘ŞdÕ3ññcÕë™R›­"Y¥²ÙK”fK‰ª˜±ªÊş²ª¼çâÓ×eåÆg®NMËÊISÚ6¦Ølatz›ÖPfU¾ŒğßİJy»~µNo²lÕˆ—‹”(e£mH‹J•xÒx	@^ú|‘ıF¬'¦|Â}*óŒÀ(¸Cîªs´ÜëNAühH?øƒDRw©OÖ»›İMe¹ØÃ½r0’3«¾Â‹6`ÉGK·8úOºÇO9ºš©Ö“ƒ®CŠoF´+h¹ª·ÕáH¹´6‚ªoŞõœï¡¤ï–±…¿RDÇ±}4.R&ŠUí¶ä|
+\j¡$\»sŒ9¡,à%,}ÈYÀ_vd»§º©q÷>*sG#Oi¢'¯²²‘®††Ã´4·º¦±²NşÏÓ~Ä~­Ù”ÔÕ+1‰ıpø£8PÂ²Sà×FK~±nÆC@4Dps!ZğüøIx1Èp>õ"EèÅF.U›a1Âû4vÉ0ñá&ãJ]°´&K£¸ˆİøÁ‘v‘ÉkW+å®Ï9™C<JBhßc?pu<‚n»ogã¾'UP¹Á˜¡Àó› ü2S¢ƒlÿiçÍ—èÑâMİé
+œ”´cùÓÅğ$N<ë¢ã@.Ãõ¢æ³®q÷ßØ‰±C
+ğoÆsK]´„»Í³&ı+´A¨€;&ÈU³øuüFB$ÇA¢áMxëş,R8´S–Äb„¥XÊº½Ü5L}rtÜ}Q1>^SÚC»lnÄÄz`Ö£™
+yˆIH¤1\ç+»²qà½´¢Í™6
+„¤ôN®jÈé6VGãét	!-Â3×Ù†QÚ“©ä×ÇAò”b;MòíƒUƒî1Jò\Zëm9A\7Ÿ¸[°U‚ä{	G)yZXÔ‘3ü¥|âäôÓ»³ÑKY÷³nE{ —†5äQ¶£º¾©iO-µe«p2;££@ãRcdºíôÅüá½@XğÅÙSé÷ñÇwÊv¤¿ºÇƒEõTw{À®°²N3H[×İÑÜÜÖNMN
+óo<tSÀòiÎòÔJ%\ÿŸx §*äi<0Ç#}Â…@ìŠ&T­ælöz/åÁQ£!›¢ócbüJxj¾Çı"æ¾ıÖ·ç?¿ãí¼³Sˆø±D‡yÈµ{Ù³4‡H¼æ?sÈåy›RŞi8ş^òì"™{öŸOÜf¿›¤Ş&%ŞÄ)ÄQ|›DË¼-³#¤¶“[ß[Ü;ETFn™JìÏŠ<s@0ÔÒâr5ïwµµ_‹=­ã‡[;[Ú÷7w¶ˆ_ùÛ8t1
+endstream
+endobj
+56 0 obj
+<< /Type /FontDescriptor /FontName /GAEKPL+LMRoman10-Bold /Flags 4 /FontBBox [ -486 -295 1607 1133 ] /Ascent 1133 /CapHeight 686 /Descent -295 /ItalicAngle 0 /StemV 106 /XHeight 444 /FontFile3 57 0 R >>
+endobj
+58 0 obj
+<< /Filter /FlateDecode /Length 398 >>        
+stream
+xÚ}’IkÃ0„ïú¯‡@rp,;Áµ˜f#	¥WGzI±ddû_-Y „lø<óäÑÈ·í>suÄ Ó¦°ÃRÕša0]ei4fŠÕ9ÊjÈ‘ßÕr[­Ø+hNÓY*EÕ2æT²KÍñîzmšàYÈ§Å~šü>ÆóÏí2X®v*ÏdDƒ‰ºğ€Ú™ƒ¨.ÆûŸŒ/5pK|¡.…’CˆÚ”Rób.ùTåvo%	où ¼'>	Éõ-$mdÅÀ«nä,7%Ùáıµ¬0OåI‘ÑÂËJ_]â	7š£òÍ—	c_Åm $I€ãÉ,lºYg9Bh7r£ŠêúºçÄáZ Ä#–)e‘1Ô™<#™h£…¹‚’ÿÑ#êÇ'ö“ik¦ÆNi?J,ÅOOsGİ®£Nìµ£^äiá¨ObO^ëùUúG1õôî~ÍşÌSÏ…½¥²±mûX­µ)È‘ëÁ6 $>N±P…r·;şûOhi³ ¿óäè 
+endstream
+endobj
+44 0 obj
+<< /Type /Font /Subtype /Type0 /Encoding /Identity-H /BaseFont /GAEKPL+LMRoman10-Bold /DescendantFonts [ 59 0 R ] /ToUnicode 58 0 R >>
+endobj
+59 0 obj
+<< /Type /Font /Subtype /CIDFontType0 /BaseFont /GAEKPL+LMRoman10-Bold /FontDescriptor 56 0 R /W 55 0 R /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> >>
+endobj
+60 0 obj
+[ 27 [ 850 ] 49 [ 738 ] 71 [ 676 ] 76 [ 880 ] 80 [ 845 ] 83 [ 769 ] 95 [ 839 ] 97 [ 625 ] 103 [ 375 782 ] 115 [ 850 ] 117 [ 850 ] ]
+endobj
+62 0 obj
+<< /Subtype /CIDFontType0C /Filter /FlateDecode /Length 1651 >>       
+stream
+xÚmUl×?Ç¾;(Æëp–ÜĞ$IÑhŒ–ˆ²„e‹W`£ÔNíØÁü'!ÊÀL°ıl§€óš±2ğmCeÚJÊ&˜&èª®0XQ]#Em	ßyÏ•vÖI“öNzïî}ßûŞï¾÷û}OEh4„J¥Ê¯¨ßºñµú¢šÚ»m•e%„&»bÙ$ñ’iYi!-VIlÄ©¥ç4¸B«¾¡Õäšqfµb‘f¹˜ Tè[JŸş6<£]"¿Q7µK•‰”öE‚Î#TD>Áÿ$$9,¥Òıß-ËLfóª
+¡¹Íëvºü|™Ùür±Ò—óL|µí­]B«o—›·yì|µ‰¯5ñ[„VyÖÍ/<|ƒÃekjä…FŞâØÆ|¯wz…@³o…‰·¸Ü>¾UğîâåÑëhrØ|;ğØ^Şïrğ›~Roá+Ÿ¯q¿åğø|I	ÏûŞå÷7¯´Ôpš¯³´Qöñ•6=uò•*ëJ*¸ÅRR³¹bã–ú&ÿ^?ß(xy»Ãos7ùLÿû‡ÿızÍ.486Û¿ÛßFÈ!V›ˆ¢¨'Ş$l„“p>" –'·ùÄ|%…¢øDµ@•ÊÓå5ªIuFık¡é'59¤»‰D0‹ÒÎVUöJ¾XLãî¬<Š¼íc¼‘Î¶‡c¹'¡vÂÃŞ#(À´Y©øğaÎÜF‘!N¤Ô#p‰$ŠÇ»®Bş0@ı›ÉÙot
+3£_ HŠÃ7 Ó€÷Q0.‘ºò¶ŞÀRxÊ3ğRæ@Fÿ¯ìë0d°QxEKã:¼ÁfÈ\£>ïnXÏeàœzµÃVÄÖÁ;`¦ô— $]'¸å2÷Ø:“{h´fIJŸ§ã‘(M‰*%¸:;g6fe¨—á*†—¦`¡HáúÙˆ)÷pòÂ)£UzŸÖM}³ì²tø²:{7û¼A¤#şuH`„µ(îç¬Cô™8
+ŸæFÄ¢‚ÜwéÜÉGötDc­Ş#GºI¢Ñ=GØH[k´ñËIúeÎşm6Y~º9‚>ÎÓHiZ:”{D{bÑ>æ4::ÄIwèÁXl¸‹Ÿ|7v’Ñ]gŸS]£TFuvÀ…Y(Ä^ìÃ‹ñ2ìÄNà±šå‡#8Ylì7,?ğÊöJÖíµX×1Õ5çÿàà~v»ó³Û$î]ú3û—_İJ]cîLXwp~Ô[»¬@·O>’ãpu6kz¸¬ìöºÔa ¢ø>.gsÅOÓDÅG 1fì	ŠŒp¢NÀ÷iXóèş—6æoF«q)‹9¸
+¥¨|§û}0İ"Â…4ŒÍ¶^&€ñõ§²=4üâPbÿŞhh”İŞÙÔ"0?İ|xˆ;|5ô!&Òs€Kßú]Áô’{¸–Í‘ÖJïR0Ğñ‘¯ÿƒáÌ£/÷rçÜ(PUP…®¸Yı×{w£ƒÌ½“ı•LKt^Ãâ¹0ó(X(¯ãt¸,(Âz¶^„Ê‹ªë“P7™™TK×`‡á³ÚI¬J±xñyrù`øVÁ•ôµ©©OwàçØ–ŠbPbˆƒ:ú:öóP8Úqµş”ğnÿåKşÎú•XU5¶£÷ŞÖ³‡¿òOz#ƒ-súöÛ
+¬-k±æeÌƒÂCìÉ(J´2-(ìçp½…N‹Å’İlOO²/•šóÆûw÷O0`¾13ÃérÅº¨ÌÒò1},+§H!ø^©ÆĞ*kàëeT+î 3¨’ÇïÃRæNî.²R°;»#¤ˆ‹¤ŸĞ°ôøjœ—äí+lÏNä‹E4>
+3°ZºûºâéÄÂÄp—,ña‘Šø×ÈìoZ…â^ÎJ÷şÏq¸oÃ+ÀNş]¶;KPã^âÍœuŠ/ş~†Ã®ğÂˆ·3*0ÍŠ
+îÈ*8ÿ¥ˆôm¨×ÃA%„*œ _QJÅ´R*¾Tìß ƒ¯A¯Î~øT„‚íf„ŠYÒ©at Å…‚Ø‚Ç±> ïÉ@v½ˆŒ»pÈç4Äs$‰ÛgÉòX&Ëø4ŠŒr"í4ašìKM~Äè”ûêY‰ÑÊ—±V¹€>]ì•ê’ğæ»İ½[mi*ÕÎEÚyâ3 š7’ˆ%±xìø±¿jµ™®ßô¾OKÄ“]ÚùÒÄsÙÓ†–.÷
+endstream
+endobj
+61 0 obj
+<< /Type /FontDescriptor /FontName /CSWEAS+LMRoman12-Bold /Flags 4 /FontBBox [ -476 -289 1577 1137 ] /Ascent 1137 /CapHeight 686 /Descent -289 /ItalicAngle 0 /StemV 104 /XHeight 444 /FontFile3 62 0 R >>
+endobj
+63 0 obj
+<< /Filter /FlateDecode /Length 409 >>        
+stream
+xÚ}’Okƒ@Åïû)¶‡@{°®&é?‚ĞØ„6-1´½šİIºweÕC¾}ggM%TPø9oÆ7o]¼•Ñ£²[ˆÆ×‚¯¡µ½“å/UÃF£'+ûL·P NÕö¿9+Kèøe^<FwW(.Œ<ô
+Nªó¢9ìµù•øïğË|Fyù±x,£ç—µ­+“¤ÑÜT$|ÏFwÔş'ãXãgkœF¼ƒkµ5<¹Bà‹…Q¹­ın-‹<>9Şi£Ü`’o½e–¤\iÙDOYcH¾¹<¶Ô…ÙY6›ñxÅ¶sGr|ÅâW§Ài³Ç Î9DEÙ7Í¼.X–q;ŒÙ¬ªxì/Vuw<ŸÀoÇæØ O‰“`VZmSIp•Ù›a "ã³%^£şÔqQjÛîäWå¼<™£\ˆI’y'¦D“Û@y <Ğ‚h*-‰ğ%Ñ2PJtf¢„(ÌLƒòæ.Ô&D·Ã”»@Ó@÷´ÈàØ¯äOæ'?Ù;‡áÑñQF>màç„Ûø.ºé×8ı ^—ì í÷
+endstream
+endobj
+41 0 obj
+<< /Type /Font /Subtype /Type0 /Encoding /Identity-H /BaseFont /CSWEAS+LMRoman12-Bold /DescendantFonts [ 64 0 R ] /ToUnicode 63 0 R >>
+endobj
+64 0 obj
+<< /Type /Font /Subtype /CIDFontType0 /BaseFont /CSWEAS+LMRoman12-Bold /FontDescriptor 61 0 R /W 60 0 R /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> >>
+endobj
+65 0 obj
+[ 28 [ 500 ] 34 [ 708 556 ] 43 [ 444 ] 45 [ 278 764 556 ] 49 [ 681 444 ] 54 [ 653 306 500 ] 62 [ 750 556 333 361 278 ] 68 [ 306 ] 72 [ 278 ] 75 [ 833 ] 77 [ 556 ] 80 [ 778 500 500 681 556 ] 86 [ 389 ] 88 [ 278 ] 95 [ 736 392 556 394 ] 103 [ 333 722 389 ] 107 [ 500 750 556 ] 112 [ 528 1028 722 ] 118 [ 528 ] 121 [ 500 ] 125 [ 556 ] ]
+endobj
+67 0 obj
+<< /Subtype /CIDFontType0C /Filter /FlateDecode /Length 4580 >>       
+stream
+xÚX	X×Ú’AETÆxkÆÎDk[WpCÔjUªÖ}×"{Ø[-eKrHØÈ	‚"¸¯u©Jéµ½Ú«¶Õj±íëÒkk¿ÁÃŸj{ÿÚûÜyòLòœ99çûŞ÷[Ş3"ÂÙ™‰DCıÍ_¾|åØ¥ËVÇÅÇNœ0~µ2B§
+V;.à‡ó#+Ã#ø×E<ãÄ³b^áŒßrtuîöÁ‡†IŒÏ°äu‚•pÜ»»ëá—»tüâú&áâDˆˆ¡C<$ş%"EıEî"ùŸm;ÉcÂ„)ïÅÅ'©£""µŠI&Lç¸OWøx(‡nKÔlRÇ†){(–y(–Ç%
+£QŠQq±Šed°*\®ğS®Wè4JµF¡ÓÅkF{(ü"£4ŠÄ8õf…ğ­Vª”Áe˜B¦T+´‘JÅûk|ıâbµŠ¥Q¡ÊXR1~¼B¡Q*‘ZmüOO­.Â#Ná.ÌÑxªz'i<ÿ¿`År¿ñK½7¹ï|íV­"<N­Sjƒ£T?8ùr`yœ:&X57,.D¹(L«Ò&Â5ŒA¼AŒ%Æ„'1‘˜DL%¼‰iÄ»Älb1—ğ!æ‰%Ä2b%±ŠXMø~ÄZb=HÁDADQÄfBEÄñD¡&¶ID²X A¸Æã„8¢×E•"ì4Õix´¸ÂÙÙ9Ùù[I½t¾ô”ôoäprùµ‹ÌåLŸ©}2ûüĞ×³ou¿·û¥ô+s]ëz¦¿ÎuáVàv€ÿ€k½VÚäNº[)7Ên¼AoÛÆAéıã6÷úzõšJá;eçÔ¾ä*uº>:óHşdj‰hfZÂ6”~@O_à¿(¦r[MmyeMQFÃ¦,¶qï	k=}â|Ø$6œ\o˜oXã2'J½.PNég<P_é8zğXCù„fï>FW]*ùŠÅïœ’QYãŞ‹
+ØÒxò£¶Û0=—qëZ8è°Açìm¸ğÀç1u¤‹…%²{Ó¿Àâ"æAÅÕöëò{_ã!L·“ªZzÃ¬`»«É£ş]F£â‡I)-½ßù?,wdK6zc1ƒß“´ÁœwŒRêÆƒÆ©kÙj|[6oİô‘$õ7æ5°P+IÊùQ›ÇBÖ?£·]jƒ‹6osÚ±è6˜oSÇørPÉ€ıKgù'mgà3ÔKTägùiÙîìdÓe‰vwÛ†ë4ôûù!ÈØiY²pãŠØ FµE½†¦Â"ª›5lr²”Ë!„¬@YÖRæ\ËGùÕô‘¦e5[bY"wãWêíĞğ}³]´ÿ6¬û^ÌO†~²ÂÈ°Ë˜™nd<bï§×N>^àıuÛ™‚+¦ˆF6Ä“"O(O¬­©,Û÷×Ù-ïâA˜ÀñàG£ÀäõàZÈ¸‡çl5OE°È&†À,Y»¦542)>!¡,¾iwIn¡•1ÏŒ[èï’n2eÊÓr2sŠnİR`(q]"NÌİ!å±¸ktÊ`5¦a"ıjNœ¤0+Ù·‡`ñÖ™øÄÕ«Ş¢ßê…?@ö°óXzùªnŞ)öĞÊ¯YòôÜ9>hàTmî”’¯Â‘óSóN°üÏ$Uú;°ŠlŠªYCã¾#Fc¦iû‘ıõvvIÍ™s2ê·1TË1º : ¢æ€†Mh5œo•7›?®;ÂpUÎÒmp¬u2&Éİºf	Aù1w—oÁïa°Ñcí»¸KV™ZŠ=ÔZ<‡ÆCŸRå}òuóTÖåj©—^5†™iÏãO&…ñ{ı0[ÊÚ¥q “tü°ª—€]—öÒS>6QímØÕñœÿTsÆ.czª‘9í¤7„îkÖ²1ÇQG“ê¥6ªz´æ„]<G
+wù/c€·# ®`ÁPŞ)…Ñ¹wìûé'…˜cİº†®ãà¨oÃ:C;ouªíğ†jæå?õØwôöI©,KãMÔB·~‡M,MR«Ç¡âFLwÉ_xî½3z,ã¹Rjt¯ï®Rc÷ÅL)ëÇK8˜r'ß&çïï‰¡«k€¬9¼aíü©k‡3˜œ©º…oz´Q‘ µHC†ƒ,·…œk´6±ğH9Ü\Èo?lÙÒv3;2“RÔrmiâŞºİ•ÕŒPŞtµàôpìmØ`ƒ¿Üÿ0®v‹Í’è~òÑ–Î©@ÖIÈ¯M2è7ı1&>ÚÁÀ:’r©J¯lH«§aÀgßçrÒXª(ÃÀìJÜ˜¸¦œˆĞMyUşlª%!9u`ÔN”ºÅ'È$”Z’g¶äf3¥Öæ³_Ñ§í›’òÙÒpsØy$Z¡	fÂ4á	›hŸÕg.nc©9sL‹ÉJ7”Ù««·Ù£“#Ó6±TÕk^WÇ€3¸üóG „¤Û%Ğt™ƒı½ñwºSÜ4„Óï:€à«É&³õSÍI‘s‘’VÎA–HVUMöĞ†SğiHùS~KU©¥ñ::@øÙÀn8w¿rŠ¢CŸ§'8]åUê_/äç:5ÚgbÁ—¼‹8US–]¹Šö\±5ÁORêÁïgÙK%p6H8r¡aa)ùóççÚ¯X×¬fpòïæHÜà.¬¸ ²B¹ê`…ì._EºÁÿ>/NÃ:Åpw—@Î4<GÈb½ÅÔ8ÜŸ)¸6³Çıò–å¹ûıL&ÁáÛ-Á·–[=¾×£ª6=uÿæ×”àÙ¢Ìœ–“Ôy¬p¸ğIAºPyl/Ís²H¦ı,õšÿ“l¯¶&&JĞ3ñ{öí¯¬µå÷"¶•~ËkzVışÔ¯‹:¨@ø¯'ñ8Çš7
+°(È€]^K2´¨8Ù]Y²W^“T—”˜°î\Üù/.·ÇPƒ»F8¿b®	)âªò‡<‡”ÿI]}5ôbÖ®ë=>ëmÏÉ>ƒ‡Q'ºÎşF•ÛØ{És­´Ğ²8ö’ú
+ÿ­$Wı)·Ô‰W³ûßE@OèıÎTªîÏãî¥eWÿKËêşl×®
+]M×4»èÜ>ğ‰¸K	ßË …©x1~ÇSp<Àb“!€Y"ÃåøuoÏ±Xş-”@¼õ×Û÷ày¸ÀQ£ôv~BO•ßw[Ìo†h~û)îÁ"¡ˆË~} ÿO…J0-_Öè™ ]`ì:(°êh<«>Œ.5É[ĞÙêÃÌÑ½ÇªÒ‡é‚jØš ´J)tQƒ€S3×(‚øëbŞ{·™œh°6³ü²™µÌ’e“ÑfZEV^D5§Ùn!Ó;&2›Ùp¤ŞëÉ†.x ®pîOĞ]Ëğ}BıÚåÌ§Ëú¿Îà§lı¯®'»`	®@|õ˜9Ä	úd2CEcöô6ÉN)LFÃ7:ª^ËÁ8?”K¶»?½
+¥·©ÏEØ˜GØyVp .‘é _“ÏóÒÙîÈ—„9[@ò­3Ér{NÛš¿¿ÔfCpÿùŞsC••­ñŒ È²*å !©Á§êNÔ¢¯]šŒ%‚CqÒ–g
+èm¿ †6°Ènê¡¿H°Âë“tzffº+’Ø‡£ÎãÉX)Ç³Ãñ<As¹3);Ñ OÏÎÌ-¼ÿW .2§À©Äwä}*ºûT~gdušêØX&6¶ZSWW]]'|­Î&À}Æ§{áFO»Q]ñßÊr‘5Ev¥™˜yé‘Ijzcê©’Ù”/“Ú76øU}P}óÒMùXz¿ÍàOG	û’”¦Ï…æİòyOó~AJ.diŠjdD ÕBùbÚªd¨S­¥ï£o–}]Ëb?Y¶@3b°Š¤{P‘ÍÂ˜ëP%}œ3ñ›\Ã^dåÓ§w)Oğƒdõªº Ÿˆ…AÉ89r}Uş±Ã{Ô¨GmÏ3#“™1˜w$Èãª>´•Û‹ê…Ä9£ã`>³¹KÌ¨kÿ´–¶‹ùLX.{¼èkïJæ$Ëv‡½ ÿìì¥›ğOÈeÒ³Pº•.F9,l"ËP>ÍdÚ‘ÆD®–ÔÅ„´N¢±Ø{òğig|nÆ³ÖÌS;>Û¶7m_Zm¸KUBat´|Ş†÷¼cgçœXË¬:kh75¹šR‘NAiI,ö'·¡4k^–ÙšÇ KvÃ&Škè¤¡Ï—ÁI€‡ÑÛÌüğ
+÷†ãr\{œšİ0Xv&fß"&º>,?8ßÅ×º°ø‚¼±¦õ.8åLT™™¬]VAdôXüSÁF´#…1dîÜ•ip©U† iì¦\èY·WÇÖ'Ô¦ÿ-Ù…ºfËüzû{òõ‘¡³¼#Î³•)6˜²w>·ôµKs²²**³™Ë+\‚1UÑ@ıôoB÷»ëÖ.p¹|¬åDMvÈï„|ûàa]sùõ²­eÒ­X'±KÁ«dwŒ¥Ëk±­ÊDz­\ˆ·(”<‚	¢­õŸè(}ô	2´²\(9•ìwtäJTRÍ˜­{QcwGc¯G²	ª÷DHå`i¢ûÏW5*·SÏà(;¯ö#çÆ(Ã¢ïÊàà¿á(ÕSÔRÓôÅèLIqßà:)ğÃ¦Ïk?owTWtãÁXğËOœûÉ_ş‚¾£	ŠÏGí1i;?tIM[„t4^(}úD€ùøìc9H'~‰İ°d®ç$ß“ÈRÖXÔZ“T™jD&óÉ³ÍèïÍ˜ÎRŸ¼³a¦ß2ûáh‰^Œ9OJ)A°é8ş2w¬W¯Mï|Â	Š­K!ãHÜ×€ûY„ğ‚üãYü˜Ä#Æ¼3Î÷µÃj†ôŸuZ,,
+äı@ZÆX*QÁA9\#Ğ‘'ÌóÓqıN-îé‹=ç% ’:„ßş-ıS>xßÇ;óØi†r…oHªµ÷éMd˜Äâ1ä,4Æ;\{¹™( Üx{áŞ“UğÉb>‡)xdÔÆš´ô‡OÍ&«v«\8 fê™7q>v†zIz1ÊFòšTÎŞ‹’øĞ,s«"¯d§«ŠY‰A’œkÎ(¦‹³
+³YøÜ,ØSv¨#k¨Û³bÓş!§æš8÷ògjı³ô1*Sİ‹ã§¦Êè­òtCª1ÁcºCğ>EbÊ6ææÈ÷]@5Â¦†ˆ÷(±›c65í|Š(bmó1Û={ñz‰ÉbÊ³¼rî™/²3Â‹Xğïî’ì²XvÓ%æ¼bÁÄé|ÌèÎı·A!‘}ù;’óå‡
+[h!uœDÜnNTŞ5WÜåÛ‹”.Ö¤£=k7™lI±òtdÌHa&à‚QP™E&s|oªìxÃ ‰‰íÅ©¹Ô˜RÈæ¤[cò¶záŒ×ÆA¥$£™³_Ì@íYód‘a³`­;şU’œcI 5ç–ä°?AÓ?q³DŸİ3déÁ¸|U~’+n0æí‚-¿ƒl| ç^q‡:òGZ9Sé6µ|§É˜±ƒy›„Úo“d³³å5Í¨âÿÑz¼E–°0¦[¤^)ñÓÅ-XBS7	[¾•å²óm¥òš­¥ÚD]JL@[ÄÉ+­çÏW30Ÿ-¹Rs*«”vÙl]¯ÙD-·!_CApMöeÆ—‘×™7M/¦Wø$x„°›dÌzG>'{bëlfÆ¡k‰'è³¯úÇa¶şjÎÍ[òiE²9è}ıfÜ‡«cè°•ö“XıÇèû‹òvÔ‘–~_Øé†¤Ql¡/š½TşBMÕÙäh]ğfê >êyÓĞ«›Å$vß%Ùn2šÜd4¢d÷‰”ê~t÷àå}M;µ•Lˆ1=n»<º&¥bÏÒ}ıÚæzà~ë±ˆÁÒ?ÌŠ- şM—Ü€IäÑ¼”ïù7-îx³;§]ßz /á6d€»ÎÆ¿W±Ö\›”Yì§òtíƒ\ûq}¯ö³e™³Ìæ¬<³ÙrÉÕÕŞjÉ5çZ,–œÜl×şÿ©\V
+endstream
+endobj
+66 0 obj
+<< /Type /FontDescriptor /FontName /TIENNP+LMRoman10-Regular /Flags 4 /FontBBox [ -430 -290 1417 1127 ] /Ascent 1127 /CapHeight 683 /Descent -290 /ItalicAngle 0 /StemV 93 /XHeight 431 /FontFile3 67 0 R >>
+endobj
+68 0 obj
+<< /Filter /FlateDecode /Length 547 >>        
+stream
+xÚ…”[kÛ@…ßõ+¶†äA±®«4CâÇØ¦ôUÖ]µº<øßwwÏ8RSƒŸgfÏÌÑ&ß¶{ÿU5Gòã§@ì¨oÆ®$ñ^´Şd²lÊ±&=lˆ©[´Û®)÷4ˆ‡E¾Ìu5<šä\——QÑ-ëßIot®ôWŠÕúåòÕf³õ¼ïšºĞaàïè<^ŠÎlÙ¡.&ı?™Â„Å½°pı¤®¯ı"Â§ Ì+­Mm‡ì½)7*¦·ÖO•Vw+¶w/Œ„ªÊÉı–µqËï¯ı@u®O7›‰©Q®ú¡»º¾½éG§¨«ôÙğ&MÒ~lÛÙ†DàÍçBÑÉœm|Ú5‰©u W&Z×»V|®-‰Èqˆ–ËFQß%u…>“736s1[›ÏÜ#­şŠ'	Ê§òwÑÙôpaÒƒ@†sKQä(‰@1bLo ´t-@+Ô% 52AqˆX
+‚‚d’ˆIP†Ó³£˜3YáÄ
+ $@/Kë}±SzAAb†„çãS0Ÿ\9J¡¬APLPˆá`
+ÏL#èeL˜6B/)Ô#VÀD)¼–ĞË˜ —Ây	½Œ	EP83…ófh—É„ùb>Ï=…»Óf ŒÕñ2VÏ@¬Î„‰2L”A/F/;(á¾¹Œ|ëìµ´;ö¹åØufÜ"º{nox¥ésWÛ¦µUîë–üöÎ±ô±öş ÈHLš
+endstream
+endobj
+36 0 obj
+<< /Type /Font /Subtype /Type0 /Encoding /Identity-H /BaseFont /TIENNP+LMRoman10-Regular /DescendantFonts [ 69 0 R ] /ToUnicode 68 0 R >>
+endobj
+69 0 obj
+<< /Type /Font /Subtype /CIDFontType0 /BaseFont /TIENNP+LMRoman10-Regular /FontDescriptor 66 0 R /W 65 0 R /CIDSystemInfo << /Registry (Adobe) /Ordering (Identity) /Supplement 0 >> >>
+endobj
+45 0 obj
+<< /Type /Pages  /Count 1 /Kids [ 21 0 R ] >>
+endobj
+70 0 obj
+<< /Names [ (Doc-Start) 37 0 R (page.1) 34 0 R (section*.1) 39 0 R (section*.2) 42 0 R ] /Limits [ (Doc-Start) (section*.2) ] >>
+endobj
+71 0 obj
+<< /Dests 70 0 R >>
+endobj
+72 0 obj
+<< /Type /Catalog /Pages 45 0 R /Names 71 0 R /MarkInfo 46 0 R/ViewerPreferences 47 0 R/Lang (en)/PageMode /UseOutlines/OpenAction <</S/GoTo /D [21 0 R /Fit] /SD [22 0 R/Fit]>>/PageLabels <</Nums[0<</S/D>>]>>/StructTreeRoot 5 0 R/Metadata 31 0 R >>
+endobj
+73 0 obj
+<< /Type /XRef /Index [ 0 74 ] /Size 74 /W [ 1 2 1 ] /Root 72 0 R /ID [ <32E43DF88D13D6A30241B58828E3211B> <32E43DF88D13D6A30241B58828E3211B> ] /Filter /FlateDecode /Length 236 >>        
+stream
+xÚÎ¿/ƒQÅñïA$„N]jbcµYMú¾ŠV4©_}'R‰ACbb@£X:IgK#b©Dc•4¹ÎğÉ¹¹7ç>ÅÏÀ`€!ªì¡Â;ZAëY´ÚóûXPiÖ™r8ÓAå:*uĞÚ*¿9¿}OP.ïŞ™} 9kÙÚlXmÚ'"âc”A¹yŞU×éNT³{EîÇã¡*èzÉç>Z˜´Ê»»ØöÎ)TÌØ—w^FÉ0Úv'ñ~;SîŞ¡İí?9QíNÛº¼GuÿÛ8BÍsÏh¢›	›G·1ÿ¸©?÷
+endstream
+endobj
+startxref
+35911
+%%EOF
